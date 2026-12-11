@@ -1,0 +1,6 @@
+# Meldestelle für Sicherheitslücken der Website huengsberg.com (RFC 9116)
+# Kontakt und Ablaufdatum bestätigt HÜNGSBERG vor dem Livegang.
+Contact: mailto:info@huengsberg.com
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://www.huengsberg.com/.well-known/security.txt

@@ -1,0 +1,544 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="/huengsberg-vorschau-intern/favicon.svg"><link rel="sitemap" href="/huengsberg-vorschau-intern/sitemap-index.xml"><meta name="theme-color" content="#ffffff"><style>@font-face{font-family:Nunito-5eac1b96ee34d60b;src:url("/huengsberg-vorschau-intern/_astro/fonts/598a833163d0816c.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:200 1000;font-style:normal;}@font-face{font-family:Nunito-5eac1b96ee34d60b;src:url("/huengsberg-vorschau-intern/_astro/fonts/be02d70e78908936.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:200 1000;font-style:normal;}@font-face{font-family:"Nunito-5eac1b96ee34d60b fallback: Arial";src:local("Arial");font-display:swap;font-weight:200 1000;font-style:normal;size-adjust:97.8015%;ascent-override:103.3726%;descent-override:36.0935%;line-gap-override:0%;}:root{--font-nunito:Nunito-5eac1b96ee34d60b,"Nunito-5eac1b96ee34d60b fallback: Arial",ui-sans-serif,system-ui,sans-serif;}</style><style>@font-face{font-family:"Fjalla One-70b2961e03df7f5c";src:url("/huengsberg-vorschau-intern/_astro/fonts/4e58a9854cd9203c.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:400;font-style:normal;}@font-face{font-family:"Fjalla One-70b2961e03df7f5c";src:url("/huengsberg-vorschau-intern/_astro/fonts/d35be6c6907c6e82.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:400;font-style:normal;}@font-face{font-family:"Fjalla One-70b2961e03df7f5c fallback: Arial";src:local("Arial");font-display:swap;font-weight:400;font-style:normal;size-adjust:87.4042%;ascent-override:115.4166%;descent-override:28.3793%;line-gap-override:0%;}:root{--font-fjalla:"Fjalla One-70b2961e03df7f5c","Fjalla One-70b2961e03df7f5c fallback: Arial","Arial Narrow",sans-serif;}</style><style>@font-face{font-family:"IBM Plex Mono-33132e80a1157d53";src:url("/huengsberg-vorschau-intern/_astro/fonts/d5154f33ee44a8d3.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:400;font-style:normal;}@font-face{font-family:"IBM Plex Mono-33132e80a1157d53";src:url("/huengsberg-vorschau-intern/_astro/fonts/f09ac20175627593.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:400;font-style:normal;}@font-face{font-family:"IBM Plex Mono-33132e80a1157d53";src:url("/huengsberg-vorschau-intern/_astro/fonts/d1241f6ca6e4bc78.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:500;font-style:normal;}@font-face{font-family:"IBM Plex Mono-33132e80a1157d53";src:url("/huengsberg-vorschau-intern/_astro/fonts/d8221eb4048440f1.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:500;font-style:normal;}@font-face{font-family:"IBM Plex Mono-33132e80a1157d53 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:400;font-style:normal;size-adjust:99.9837%;ascent-override:102.5167%;descent-override:27.5045%;}@font-face{font-family:"IBM Plex Mono-33132e80a1157d53 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:500;font-style:normal;size-adjust:99.9837%;ascent-override:102.5167%;descent-override:27.5045%;}:root{--font-plex-mono:"IBM Plex Mono-33132e80a1157d53","IBM Plex Mono-33132e80a1157d53 fallback: Courier New",ui-monospace,monospace;}</style><title>Datenschutzerklärung der HÜNGSBERG GmbH | HÜNGSBERG</title><meta name="description" content="Datenschutzerklärung der HÜNGSBERG GmbH: verantwortliche Stelle, Ihre Rechte nach der DSGVO und wie wir Daten auf dieser Website verarbeiten."><link rel="canonical" href="https://qivox1.github.io/datenschutz"><meta name="robots" content="noindex, nofollow"><meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="HÜNGSBERG GmbH"><meta property="og:title" content="Datenschutzerklärung der HÜNGSBERG GmbH | HÜNGSBERG"><meta property="og:description" content="Datenschutzerklärung der HÜNGSBERG GmbH: verantwortliche Stelle, Ihre Rechte nach der DSGVO und wie wir Daten auf dieser Website verarbeiten."><meta property="og:url" content="https://qivox1.github.io/datenschutz"><meta property="og:image" content="https://qivox1.github.io/og-default.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://qivox1.github.io/#organization","name":"HÜNGSBERG GmbH","legalName":"HÜNGSBERG GmbH","alternateName":"HÜNGSBERG","description":"Die HÜNGSBERG GmbH ist ein familiengeführter Anbieter für elektronischen Datenaustausch (EDI) und CAD-Datenaustausch. Seit über 45 Jahren entwickelt das Unternehmen in Hallbergmoos bei München eigene Software wie ediDAX, clearDAX, webDAX, engDAX und teamDAX und betreut Hersteller, Zulieferer, Händler und Logistiker mit eigenem Support.","url":"https://qivox1.github.io/","logo":"https://qivox1.github.io/logo.svg","foundingDate":"1981","email":"info@huengsberg.com","telephone":"+4981195920","faxNumber":"+49 811 9592-399","address":{"@type":"PostalAddress","streetAddress":"Lilienthalstraße 29","postalCode":"85399","addressLocality":"Hallbergmoos","addressRegion":"Bayern","addressCountry":"DE"},"sameAs":["https://www.linkedin.com/company/h%C3%BCngsberg-ag","https://www.xing.com/pages/hungsberggmbh","https://www.youtube.com/channel/UCGHxTjVg2CTWcBnJIeJmW6g"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://qivox1.github.io/#website","url":"https://qivox1.github.io/","name":"HÜNGSBERG GmbH","inLanguage":"de","publisher":{"@id":"https://qivox1.github.io/#organization"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://qivox1.github.io/"},{"@type":"ListItem","position":2,"name":"Datenschutzerklärung","item":"https://qivox1.github.io/datenschutz"}]}</script><link rel="alternate" type="text/markdown" href="/huengsberg-vorschau-intern/datenschutz.md"><link rel="stylesheet" href="/huengsberg-vorschau-intern/_astro/Text.DP-xG_2M.css"></head><body class="min-h-dvh"><a href="#inhalt" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-[var(--radius-button)] focus:bg-petrol-700 focus:px-4 focus:py-2 focus:text-white">Zum Inhalt springen</a><hb-kopf class="group/kopf sticky top-0 z-40 block lg:static"><div class="rahmen-dunkel hidden bg-nacht-800 px-6 text-white lg:block"><div class="mx-auto flex h-[38px] max-w-inhalt items-center justify-between gap-6 font-mono text-[12.5px] uppercase tracking-[0.08em]"><span class="text-nacht-200">EDI- und CAD-Datenaustausch seit über 45 Jahren</span><span class="flex items-center gap-7"><a href="tel:+4981195920" class="text-white no-underline hover:text-gruen-400">+49 811 9592-0</a><a href="/huengsberg-vorschau-intern/services/lizenz-und-service-vertrag" class="text-white no-underline hover:text-gruen-400">Support</a><span class="flex items-center gap-2.5"><a href="/huengsberg-vorschau-intern/" lang="de" aria-label="Deutsch" aria-current="true" class="no-underline hover:text-gruen-400 font-bold text-white">DE</a><span aria-hidden="true">·</span><a lang="en" aria-label="English" class="no-underline hover:text-gruen-400 text-nacht-200">EN</a></span></span></div></div><div class="relative border-b border-blau-100 bg-surface px-4 lg:px-6"><div class="mx-auto flex h-16 max-w-inhalt items-center justify-between gap-4 lg:h-24"><a href="/huengsberg-vorschau-intern/" class="flex items-center"><img src="/huengsberg-vorschau-intern/logo.svg" alt="HÜNGSBERG – connects your business" width="237" height="48" style="height:48px;width:auto" class="block max-lg:h-[34px]!"></a><button type="button" data-menue-knopf aria-expanded="false" aria-controls="hauptmenue" class="flex min-h-11 items-center gap-2.5 pl-3 text-[13px] font-bold uppercase tracking-widest text-nacht-800 lg:hidden"><span class="group-data-[offen]/kopf:hidden">Menü</span><span class="hidden group-data-[offen]/kopf:inline">Schließen</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="group-data-[offen]/kopf:hidden" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="hidden group-data-[offen]/kopf:block" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button><nav id="hauptmenue" aria-label="Hauptmenü" class="max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:top-16 max-lg:hidden max-lg:overflow-y-auto max-lg:bg-nacht-800 max-lg:px-5 max-lg:pb-8 max-lg:pt-2 max-lg:text-white group-data-[offen]/kopf:max-lg:block lg:flex lg:gap-11 lg:whitespace-nowrap"><details name="hauptmenue" class="group/punkt"><summary class="flex cursor-pointer items-center justify-between gap-2 max-lg:min-h-[60px] max-lg:border-b max-lg:border-white/15 max-lg:font-display max-lg:text-[26px] max-lg:group-open/punkt:border-b-[3px] max-lg:group-open/punkt:border-gruen-500 lg:h-24 lg:border-y-4 lg:border-transparent lg:text-[14.5px] lg:font-bold lg:uppercase lg:tracking-widest lg:hover:text-blau-700 lg:group-open/punkt:border-b-gruen-500 lg:group-open/punkt:text-nacht-800 lg:text-graphit">Lösungen<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-open/punkt:rotate-180 max-lg:group-open/punkt:text-gruen-400" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lg:absolute lg:inset-x-0 lg:top-full lg:z-30"><div class="rahmen-dunkel bg-nacht-800 text-white lg:whitespace-normal lg:shadow-flaeche"><div class="mx-auto grid max-w-inhalt gap-x-12 max-lg:pb-5 lg:px-6 lg:py-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_26.25rem]"><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">EDI-Lösungen</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/loesungen/edidax" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">ediDAX</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">EDI selbst betreiben, direkt am ERP-System</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/cleardax" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">clearDAX</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">EDI als Service, ohne eigene Infrastruktur</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/webdax" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">webDAX</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">EDI im Browser, ohne ERP-Anbindung</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/prozessabsicherung" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Prozessabsicherung</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/e-rechnung" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">E-Rechnung</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/erweiterungen" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Erweiterungen</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">Module für Ihr bestehendes System</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/edi" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-[17px] lg:text-[19px]">Alle EDI-Lösungen</span></a></li></ul></div></div><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">CAD-Lösungen</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/loesungen/engdax" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">engDAX</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/teamdax" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">teamDAX</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/portalcompany" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">portalCompany</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/cad" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-[17px] lg:text-[19px]">Alle CAD-Lösungen</span></a></li></ul></div></div><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-3 pt-4 lg:border-b lg:border-white/15 lg:pt-0">Branchen</p><ul class="grid grid-cols-2 gap-3 lg:gap-4 lg:pt-4"><li><a href="/huengsberg-vorschau-intern/branchen/handel" class="group/karte relative block aspect-[4/3] overflow-hidden rounded-karte text-white no-underline"><span aria-hidden="true" class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover/karte:scale-105" style="background-image:url(/huengsberg-vorschau-intern/_astro/rampe.BSEYmUJZ_kkFda.webp)"></span><span class="absolute inset-0 bg-linear-to-t from-nacht-900/85 to-transparent to-60%"></span><strong class="absolute bottom-2.5 left-3 right-3 text-[17px] leading-tight">Handel</strong><span class="group/pin absolute z-10 flex items-center justify-center rounded-full bg-white/95 font-mono font-medium text-nacht-800 no-underline shadow-pin right-2 top-2 size-[22px] text-[11px]" title="Mit KI erzeugt"><span aria-hidden="true">cr</span><span class="sr-only">Mit KI erzeugtes Bild</span></span></a></li><li><a href="/huengsberg-vorschau-intern/branchen/logistik" class="group/karte relative block aspect-[4/3] overflow-hidden rounded-karte text-white no-underline"><span aria-hidden="true" class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover/karte:scale-105" style="background-image:url(/huengsberg-vorschau-intern/_astro/logistik.C7hRr-ko_ZAMb5B.webp)"></span><span class="absolute inset-0 bg-linear-to-t from-nacht-900/85 to-transparent to-60%"></span><strong class="absolute bottom-2.5 left-3 right-3 text-[17px] leading-tight">Logistik</strong><span class="group/pin absolute z-10 flex items-center justify-center rounded-full bg-white/95 font-mono font-medium text-nacht-800 no-underline shadow-pin right-2 top-2 size-[22px] text-[11px]" title="Mit KI erzeugt"><span aria-hidden="true">cr</span><span class="sr-only">Mit KI erzeugtes Bild</span></span></a></li><li><a href="/huengsberg-vorschau-intern/branchen/medizintechnik" class="group/karte relative block aspect-[4/3] overflow-hidden rounded-karte text-white no-underline"><span aria-hidden="true" class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover/karte:scale-105" style="background-image:url(/huengsberg-vorschau-intern/_astro/messraum.BAgV0fn8_28xe8w.webp)"></span><span class="absolute inset-0 bg-linear-to-t from-nacht-900/85 to-transparent to-60%"></span><strong class="absolute bottom-2.5 left-3 right-3 text-[17px] leading-tight">Medizintechnik</strong><span class="group/pin absolute z-10 flex items-center justify-center rounded-full bg-white/95 font-mono font-medium text-nacht-800 no-underline shadow-pin right-2 top-2 size-[22px] text-[11px]" title="Mit KI erzeugt"><span aria-hidden="true">cr</span><span class="sr-only">Mit KI erzeugtes Bild</span></span></a></li><li><a href="/huengsberg-vorschau-intern/branchen/automotive" class="group/karte relative block aspect-[4/3] overflow-hidden rounded-karte text-white no-underline"><span aria-hidden="true" class="absolute inset-0 bg-cover bg-center transition-transform duration-300 group-hover/karte:scale-105" style="background-image:url(/huengsberg-vorschau-intern/_astro/presswerk.Cu6utRk2_114Gwy.webp)"></span><span class="absolute inset-0 bg-linear-to-t from-nacht-900/85 to-transparent to-60%"></span><strong class="absolute bottom-2.5 left-3 right-3 text-[17px] leading-tight">Automotive</strong><span class="group/pin absolute z-10 flex items-center justify-center rounded-full bg-white/95 font-mono font-medium text-nacht-800 no-underline shadow-pin right-2 top-2 size-[22px] text-[11px]" title="Mit KI erzeugt"><span aria-hidden="true">cr</span><span class="sr-only">Mit KI erzeugtes Bild</span></span></a></li></ul></div></div><div class="bg-nacht-900 max-lg:-mx-5 max-lg:mb-5 max-lg:px-5 lg:px-6"><div class="mx-auto flex max-w-inhalt flex-wrap items-center gap-x-7 gap-y-3 py-4 lg:px-6"><span class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400">Nicht sicher?</span><strong class="text-[17px] lg:text-[19px]">Der Vergleich zeigt, welche EDI-Lösung zu Ihnen passt.</strong><a href="/huengsberg-vorschau-intern/loesungen/edi#vergleich" class="border-b-2 border-gruen-500 pb-1 font-mono text-[13px] uppercase tracking-[0.08em] text-white no-underline hover:text-gruen-400">Alle Lösungen im Vergleich</a><a href="/huengsberg-vorschau-intern/branchen/weitere-branchen" class="border-b-2 border-gruen-500 pb-1 font-mono text-[13px] uppercase tracking-[0.08em] text-white no-underline hover:text-gruen-400">Weitere Branchen</a></div></div></div></div></details><details name="hauptmenue" class="group/punkt"><summary class="flex cursor-pointer items-center justify-between gap-2 max-lg:min-h-[60px] max-lg:border-b max-lg:border-white/15 max-lg:font-display max-lg:text-[26px] max-lg:group-open/punkt:border-b-[3px] max-lg:group-open/punkt:border-gruen-500 lg:h-24 lg:border-y-4 lg:border-transparent lg:text-[14.5px] lg:font-bold lg:uppercase lg:tracking-widest lg:hover:text-blau-700 lg:group-open/punkt:border-b-gruen-500 lg:group-open/punkt:text-nacht-800 lg:text-graphit">Services<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-open/punkt:rotate-180 max-lg:group-open/punkt:text-gruen-400" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lg:absolute lg:inset-x-0 lg:top-full lg:z-30"><div class="rahmen-dunkel bg-nacht-800 text-white lg:whitespace-normal lg:shadow-flaeche"><div class="mx-auto grid max-w-inhalt gap-x-12 max-lg:pb-5 lg:px-6 lg:py-10 lg:grid-cols-[minmax(0,34rem)]"><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Services</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/services/consulting" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Consulting</span></a></li><li><a href="/huengsberg-vorschau-intern/services/oftp2-rundum-service" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">OFTP2 Rundum-Service</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">Einrichtung und Betrieb der Übertragung</span></a></li><li><a href="/huengsberg-vorschau-intern/services/stundenkontingente" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Stundenkontingente</span></a></li><li><a href="/huengsberg-vorschau-intern/services/lizenz-und-service-vertrag" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Lizenz- und Service-Vertrag</span></a></li><li><a href="/huengsberg-vorschau-intern/services" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-[17px] lg:text-[19px]">Alle Services</span></a></li></ul></div></div></div></div></div></details><details name="hauptmenue" class="group/punkt"><summary class="flex cursor-pointer items-center justify-between gap-2 max-lg:min-h-[60px] max-lg:border-b max-lg:border-white/15 max-lg:font-display max-lg:text-[26px] max-lg:group-open/punkt:border-b-[3px] max-lg:group-open/punkt:border-gruen-500 lg:h-24 lg:border-y-4 lg:border-transparent lg:text-[14.5px] lg:font-bold lg:uppercase lg:tracking-widest lg:hover:text-blau-700 lg:group-open/punkt:border-b-gruen-500 lg:group-open/punkt:text-nacht-800 lg:text-graphit">Kunden<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-open/punkt:rotate-180 max-lg:group-open/punkt:text-gruen-400" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lg:absolute lg:inset-x-0 lg:top-full lg:z-30"><div class="rahmen-dunkel bg-nacht-800 text-white lg:whitespace-normal lg:shadow-flaeche"><div class="mx-auto grid max-w-inhalt gap-x-12 max-lg:pb-5 lg:px-6 lg:py-10 lg:grid-cols-2"><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Success Stories</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/kunden/koller-formenbau" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Koller Formenbau</span></a></li><li><a href="/huengsberg-vorschau-intern/kunden/witzenmann" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Witzenmann</span></a></li><li><a href="/huengsberg-vorschau-intern/kunden/finoba-automotive-bavaria" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">FINOBA Automotive Bavaria</span></a></li><li><a href="/huengsberg-vorschau-intern/kunden/koelle" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Kölle</span></a></li></ul></div></div><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Weitere</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/kunden/boenders-gmbh-spedition" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Bönders Spedition</span></a></li><li><a href="/huengsberg-vorschau-intern/kunden/j-d-von-hagen" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">J. D. von Hagen</span></a></li><li><a href="/huengsberg-vorschau-intern/kunden/wimmer" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Wimmer</span></a></li><li><a href="/huengsberg-vorschau-intern/kunden" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-[17px] lg:text-[19px]">Alle Kunden und Projekte</span></a></li></ul></div></div></div></div></div></details><details name="hauptmenue" class="group/punkt"><summary class="flex cursor-pointer items-center justify-between gap-2 max-lg:min-h-[60px] max-lg:border-b max-lg:border-white/15 max-lg:font-display max-lg:text-[26px] max-lg:group-open/punkt:border-b-[3px] max-lg:group-open/punkt:border-gruen-500 lg:h-24 lg:border-y-4 lg:border-transparent lg:text-[14.5px] lg:font-bold lg:uppercase lg:tracking-widest lg:hover:text-blau-700 lg:group-open/punkt:border-b-gruen-500 lg:group-open/punkt:text-nacht-800 lg:text-graphit">Wissen<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-open/punkt:rotate-180 max-lg:group-open/punkt:text-gruen-400" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lg:absolute lg:inset-x-0 lg:top-full lg:z-30"><div class="rahmen-dunkel bg-nacht-800 text-white lg:whitespace-normal lg:shadow-flaeche"><div class="mx-auto grid max-w-inhalt gap-x-12 max-lg:pb-5 lg:px-6 lg:py-10 lg:grid-cols-2"><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Wissen</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/wissen/fachartikel" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Fachartikel</span></a></li><li><a href="/huengsberg-vorschau-intern/wissen/webinare" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Webinare</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">Termine und Aufzeichnungen</span></a></li><li><a href="/huengsberg-vorschau-intern/wissen/autoren" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Autoren</span></a></li><li><a href="/huengsberg-vorschau-intern/wissen" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-[17px] lg:text-[19px]">Alles im Bereich Wissen</span></a></li></ul></div></div><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Themen</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/loesungen/e-rechnung" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">E-Rechnung</span></a></li><li><a href="/huengsberg-vorschau-intern/branchen/handel" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">EDI im Handel</span></a></li><li><a href="/huengsberg-vorschau-intern/wissen/fachartikel/edi-fuer-kmu" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">EDI für KMU</span></a></li><li><a href="/huengsberg-vorschau-intern/loesungen/cad" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">CAD-Datenaustausch</span></a></li></ul></div></div></div></div></div></details><details name="hauptmenue" class="group/punkt"><summary class="flex cursor-pointer items-center justify-between gap-2 max-lg:min-h-[60px] max-lg:border-b max-lg:border-white/15 max-lg:font-display max-lg:text-[26px] max-lg:group-open/punkt:border-b-[3px] max-lg:group-open/punkt:border-gruen-500 lg:h-24 lg:border-y-4 lg:border-transparent lg:text-[14.5px] lg:font-bold lg:uppercase lg:tracking-widest lg:hover:text-blau-700 lg:group-open/punkt:border-b-gruen-500 lg:group-open/punkt:text-nacht-800 lg:text-graphit">Unternehmen<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-open/punkt:rotate-180 max-lg:group-open/punkt:text-gruen-400" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="lg:absolute lg:inset-x-0 lg:top-full lg:z-30"><div class="rahmen-dunkel bg-nacht-800 text-white lg:whitespace-normal lg:shadow-flaeche"><div class="mx-auto grid max-w-inhalt gap-x-12 max-lg:pb-5 lg:px-6 lg:py-10 lg:grid-cols-2"><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Unternehmen</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/unternehmen/ueber-uns" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Über uns</span></a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/geschichte" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Geschichte</span></a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/mission-vision-werte" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Mission, Vision, Werte</span></a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/qualitaetsmanagement" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Qualitätsmanagement</span></a></li></ul></div></div><div class="flex flex-col lg:gap-8"><div class="flex flex-col"><p class="font-mono text-[12.5px] uppercase tracking-[0.08em] text-gruen-400 pb-1.5 pt-4 lg:border-b lg:border-white/15 lg:pb-3 lg:pt-0">Netzwerk und Karriere</p><ul class="flex flex-col lg:pt-2"><li><a href="/huengsberg-vorschau-intern/unternehmen/partner" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Partner</span></a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/karriere" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Karriere</span></a></li><li><a href="/huengsberg-vorschau-intern/downloads" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Downloads</span><span class="text-[15px] leading-snug text-nacht-200 lg:max-h-0 lg:overflow-hidden lg:opacity-0 lg:transition-all lg:duration-200 lg:group-hover/eintrag:max-h-12 lg:group-hover/eintrag:opacity-100 lg:group-focus-visible/eintrag:max-h-12 lg:group-focus-visible/eintrag:opacity-100">Unterlagen für Kunden</span></a></li><li><a href="/huengsberg-vorschau-intern/kontakt" class="group/eintrag flex min-h-11 flex-col justify-center border-b border-white/15 py-2 text-white no-underline hover:text-gruen-400 lg:border-0 lg:py-2.5"><span class="font-bold leading-snug text-xl lg:text-2xl">Kontakt</span></a></li></ul></div></div></div></div></div></details><div class="rahmen-dunkel flex flex-col gap-4 pt-7 lg:hidden"><a href="#kontakt" data-menue-schliessen class="a-knopf a-knopf-cta">Beratung vereinbaren</a><div class="mt-3 flex flex-col gap-4 border-t border-white/15 pt-5"><a href="tel:+4981195920" class="flex min-h-11 items-center font-mono text-[19px] text-white no-underline">+49 811 9592-0</a><div class="flex flex-wrap gap-x-7 gap-y-4 font-mono text-[12.5px] uppercase tracking-[0.08em]"><a href="/huengsberg-vorschau-intern/services/lizenz-und-service-vertrag" class="border-b-2 border-gruen-500 pb-1 text-white no-underline">Support erreichen</a><a href="https://get.teamviewer.com/Huengsberg" rel="noopener" class="border-b-2 border-gruen-500 pb-1 text-white no-underline">Fernwartung starten</a></div><div class="flex items-center gap-2.5 font-mono text-[12.5px] uppercase tracking-[0.08em]"><a href="/huengsberg-vorschau-intern/" lang="de" aria-label="Deutsch" aria-current="true" class="flex min-h-11 items-center no-underline font-bold text-white">DE</a><span aria-hidden="true">·</span><a lang="en" aria-label="English" class="flex min-h-11 items-center no-underline text-nacht-200">EN</a></div></div></div></nav></div></div></hb-kopf><script type="module">var e=class extends HTMLElement{connectedCallback(){let e=this.querySelector(`[data-menue-knopf]`),t=[...this.querySelectorAll(`details`)],n=()=>t.forEach(e=>{e.open=!1}),r=t=>{this.toggleAttribute(`data-offen`,t),e?.setAttribute(`aria-expanded`,String(t)),document.documentElement.classList.toggle(`overflow-hidden`,t),t||n()};e?.addEventListener(`click`,()=>r(!this.hasAttribute(`data-offen`))),this.querySelectorAll(`[data-menue-schliessen]`).forEach(e=>e.addEventListener(`click`,()=>r(!1))),t.forEach(e=>e.addEventListener(`toggle`,()=>{e.open&&t.filter(t=>t!==e).forEach(e=>{e.open=!1})})),document.addEventListener(`keydown`,n=>{if(n.key!==`Escape`)return;let i=t.find(e=>e.open);i?(i.open=!1,i.querySelector(`summary`)?.focus()):this.hasAttribute(`data-offen`)&&(r(!1),e?.focus())}),document.addEventListener(`click`,e=>{this.contains(e.target)||n()}),window.matchMedia(`(min-width: 64rem)`).addEventListener(`change`,()=>r(!1))}};customElements.define(`hb-kopf`,e);</script><main id="inhalt"><div class="px-5 py-3.5 sm:px-6"><nav aria-label="Brotkrumen" class="text-[15px] text-grau-600 mx-auto max-w-inhalt"><ol class="flex flex-wrap items-center gap-x-2 gap-y-1"><li class="flex items-center gap-2"><a href="/huengsberg-vorschau-intern/" class="a-verweis font-normal">Startseite</a></li><li class="flex items-center gap-2"><span aria-hidden="true">›</span><span aria-current="page">Datenschutzerklärung</span></li></ol></nav></div><header class="bg-blau-50 px-5 py-9 sm:px-6 lg:py-14"><div class="mx-auto flex max-w-inhalt flex-col gap-5"><p class="t-kenn">Rechtliches</p><h1 class="t-h1 max-w-[20em] text-graphit">Datenschutzerklärung</h1></div></header><div class="px-5 pb-16 pt-10 sm:px-6 lg:pb-24 lg:pt-16"><div class="mx-auto flex max-w-text flex-col gap-12 lg:gap-16"><div class="fliesstext"><p><span class="offen">[Prüfen vor dem Livegang: Diese Datenschutzerklärung stammt von der bisherigen Website. Sie beschreibt Dienste, die die neue Website nicht einsetzt (Cookie-Banner, Sprachumschaltung per Plugin, Google Analytics, eingebettete Medien, LinkedIn Insights) und nennt die bisherige Agentur als Dienstleister. Bitte vom Datenschutzbeauftragten an die neue Website anpassen lassen: Hosting, Kontaktformular, Newsletter, Downloadbereich, Terminbuchung.]</span></p>
+<p>Verantwortliche Stelle im Sinne der Datenschutzgesetze, insbesondere der EU-Datenschutzgrundverordnung (DSGVO), ist:</p>
+<p>HÜNGSBERG GmbH Frau Vanessa Ibel-Hüngsberg Lilienthalstraße 29 85399 Hallbergmoos Telefon: <a href="tel:00498119592430">+49 811 9592-430</a> E-Mail: <a href="mailto:datenschutz@huengsberg.com">datenschutz@huengsberg.com</a></p>
+<h2 id="ihre-betroffenenrechte">Ihre Betroffenenrechte</h2>
+<p>Unter den angegebenen Kontaktdaten unseres Datenschutzbeauftragten können Sie jederzeit folgende Rechte ausüben:</p>
+<ul>
+<li>Auskunft über Ihre bei uns gespeicherten Daten und deren Verarbeitung (Art. 15 DSGVO),</li>
+<li>Berichtigung unrichtiger personenbezogener Daten (Art. 16 DSGVO),</li>
+<li>Löschung Ihrer bei uns gespeicherten Daten (Art. 17 DSGVO),</li>
+<li>Einschränkung der Datenverarbeitung, sofern wir Ihre Daten aufgrund gesetzlicher Pflichten noch nicht löschen dürfen (Art. 18 DSGVO),</li>
+<li>Widerspruch gegen die Verarbeitung Ihrer Daten bei uns (Art. 21 DSGVO) und</li>
+<li>Datenübertragbarkeit, sofern Sie in die Datenverarbeitung eingewilligt haben oder einen Vertrag mit uns abgeschlossen haben (Art. 20 DSGVO).</li>
+</ul>
+<p>Sofern Sie uns eine Einwilligung erteilt haben, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen.</p>
+<p>Sie können sich jederzeit mit einer Beschwerde an eine Aufsichtsbehörde wenden, z. B. an die zuständige Aufsichtsbehörde des Bundeslands Ihres Wohnsitzes oder an die für uns als verantwortliche Stelle zuständige Behörde.</p>
+<p>Eine Liste der Aufsichtsbehörden (für den nichtöffentlichen Bereich) mit Anschrift finden Sie unter: <a href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html">https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html</a>.</p>
+<h2 id="erfassung-allgemeiner-informationen-beim-besuch-unserer-website">Erfassung allgemeiner Informationen beim Besuch unserer Website</h2>
+<h3 id="art-und-zweck-der-verarbeitung">Art und Zweck der Verarbeitung:</h3>
+<p>Wenn Sie auf unsere Website zugreifen, d.h., wenn Sie sich nicht registrieren oder anderweitig Informationen übermitteln, werden automatisch Informationen allgemeiner Natur erfasst. Diese Informationen (Server-Logfiles) beinhalten etwa die Art des Webbrowsers, das verwendete Betriebssystem, den Domainnamen Ihres Internet-Service-Providers, Ihre IP-Adresse und ähnliches. Hierbei handelt es sich ausschließlich um Informationen, welche keine Rückschlüsse auf Ihre Person zulassen.</p>
+<p>Sie werden insbesondere zu folgenden Zwecken verarbeitet:</p>
+<ul>
+<li>Sicherstellung eines problemlosen Verbindungsaufbaus der Website,</li>
+<li>Sicherstellung einer reibungslosen Nutzung unserer Website,</li>
+<li>Auswertung der Systemsicherheit und -stabilität sowie</li>
+<li>zu weiteren administrativen Zwecken.</li>
+</ul>
+<p>Wir verwenden Ihre Daten nicht, um Rückschlüsse auf Ihre Person zu ziehen. Informationen dieser Art werden von uns ggfs. statistisch ausgewertet, um unseren Internetauftritt und die dahinterstehende Technik zu optimieren.</p>
+<h3 id="rechtsgrundlage">Rechtsgrundlage:</h3>
+<p>Die Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. f DSGVO auf Basis unseres berechtigten Interesses an der Verbesserung der Stabilität und Funktionalität unserer Website.</p>
+<h3 id="empfänger">Empfänger:</h3>
+<p>Empfänger der Daten sind technische Dienstleister, die für den Betrieb und die Wartung unserer Webseite als Auftragsverarbeiter tätig werden.</p>
+<h3 id="speicherdauer">Speicherdauer:</h3>
+<p>Die Daten werden gelöscht, sobald diese für den Zweck der Erhebung nicht mehr erforderlich sind. Dies ist für die Daten, die der Bereitstellung der Webseite dienen, grundsätzlich der Fall, wenn die jeweilige Sitzung beendet ist.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich">Bereitstellung vorgeschrieben oder erforderlich:</h3>
+<p>Die Bereitstellung der vorgenannten personenbezogenen Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Ohne die IP-Adresse ist jedoch der Dienst und die Funktionsfähigkeit unserer Website nicht gewährleistet. Zudem können einzelne Dienste und Services nicht verfügbar oder eingeschränkt sein. Aus diesem Grund ist ein Widerspruch ausgeschlossen.</p>
+<h2 id="cookies">Cookies</h2>
+<h3 id="art-und-zweck-der-verarbeitung-1">Art und Zweck der Verarbeitung:</h3>
+<p>Wie viele andere Webseiten verwenden wir auch so genannte „Cookies“. Cookies sind kleine Textdateien, die von einem Websiteserver auf Ihre Festplatte übertragen werden. Hierdurch erhalten wir automatisch bestimmte Daten wie z. B. IP-Adresse, verwendeter Browser, Betriebssystem und Ihre Verbindung zum Internet.</p>
+<p>Cookies können nicht verwendet werden, um Programme zu starten oder Viren auf einen Computer zu übertragen. Anhand der in Cookies enthaltenen Informationen können wir Ihnen die Navigation erleichtern und die korrekte Anzeige unserer Webseiten ermöglichen.</p>
+<p>In keinem Fall werden die von uns erfassten Daten an Dritte weitergegeben oder ohne Ihre Einwilligung eine Verknüpfung mit personenbezogenen Daten hergestellt.</p>
+<p>Natürlich können Sie unsere Website grundsätzlich auch ohne Cookies betrachten. Internet-Browser sind regelmäßig so eingestellt, dass sie Cookies akzeptieren. Im Allgemeinen können Sie die Verwendung von Cookies jederzeit über die Einstellungen Ihres Browsers deaktivieren. Bitte verwenden Sie die Hilfefunktionen Ihres Internetbrowsers, um zu erfahren, wie Sie diese Einstellungen ändern können. Bitte beachten Sie, dass einzelne Funktionen unserer Website möglicherweise nicht funktionieren, wenn Sie die Verwendung von Cookies deaktiviert haben.</p>
+<h3 id="speicherdauer-und-eingesetzte-cookies">Speicherdauer und eingesetzte Cookies:</h3>
+<p>Soweit Sie uns durch Ihre Browsereinstellungen oder Zustimmung die Verwendung von Cookies erlauben, können folgende Cookies auf unseren Webseiten zum Einsatz kommen:</p>
+<p>Google Analytics und Google AdWords. Diese Cookies verlieren nach 30 Tagen ihre Gültigkeit und dienen nicht der persönlichen Identifizierung.</p>
+<p>Soweit diese Cookies (auch) personenbezogene Daten betreffen können, informieren wir Sie darüber in den folgenden Abschnitten.</p>
+<h3 id="essenziell">Essenziell</h3>
+<p>Essenzielle Cookies ermöglichen grundlegende Funktionen und sind für die einwandfreie Funktion der Website erforderlich.</p>
+<h4 id="borlabs-cookie">Borlabs Cookie</h4>
+<table tabindex="0" aria-label="Borlabs Cookie">
+<thead>
+<tr>
+<th>Name</th>
+<th>Borlabs Cookie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Eigentümer dieser Website, <a href="/huengsberg-vorschau-intern/impressum">Impressum</a></td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Speichert die Einstellungen der Besucher, die in der Cookie Box von Borlabs Cookie ausgewählt wurden.</td>
+</tr>
+<tr>
+<td>Cookie Name</td>
+<td>borlabs-cookie</td>
+</tr>
+<tr>
+<td>Cookie Laufzeit</td>
+<td>1 Jahr</td>
+</tr>
+</tbody>
+</table>
+<h4 id="wpml">WPML</h4>
+<table tabindex="0" aria-label="WPML">
+<thead>
+<tr>
+<th>Name</th>
+<th>WPML</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Eigentümer dieser Website</td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Speichert die aktuelle Sprache.</td>
+</tr>
+<tr>
+<td>Cookie Name</td>
+<td><em>icl</em><em>, wpml_</em>, wp-wpml_*</td>
+</tr>
+<tr>
+<td>Cookie Laufzeit</td>
+<td>1 Tag</td>
+</tr>
+</tbody>
+</table>
+<h3 id="statistiken">Statistiken</h3>
+<p>Statistik Cookies erfassen Informationen anonym. Diese Informationen helfen uns zu verstehen, wie unsere Besucher unsere Website nutzen.</p>
+<h4 id="google-analytics">Google Analytics</h4>
+<table tabindex="0" aria-label="Google Analytics">
+<thead>
+<tr>
+<th>Name</th>
+<th>Google Analytics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland</td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Cookie von Google für Website-Analysen. Erzeugt statistische Daten darüber, wie der Besucher die Website nutzt.</td>
+</tr>
+<tr>
+<td>Datenschutzerklärung</td>
+<td><a href="https://policies.google.com/privacy?hl=de">https://policies.google.com/privacy?hl=de</a></td>
+</tr>
+<tr>
+<td>Cookie Name</td>
+<td>_ga,_gat,_gid</td>
+</tr>
+<tr>
+<td>Cookie Laufzeit</td>
+<td>2 Monate</td>
+</tr>
+</tbody>
+</table>
+<h3 id="marketing">Marketing</h3>
+<p>Marketing-Cookies werden von Drittanbietern oder Publishern verwendet, um personalisierte Werbung anzuzeigen. Sie tun dies, indem sie Besucher über Websites hinweg verfolgen.</p>
+<h3 id="externe-medien">Externe Medien</h3>
+<p>Inhalte von Videoplattformen und Social-Media-Plattformen werden standardmäßig blockiert. Wenn Cookies von externen Medien akzeptiert werden, bedarf der Zugriff auf diese Inhalte keiner manuellen Einwilligung mehr.</p>
+<h4 id="facebook">Facebook</h4>
+<table tabindex="0" aria-label="Facebook">
+<thead>
+<tr>
+<th>Name</th>
+<th>Facebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Meta Platforms Ireland Limited, 4 Grand Canal Square, Dublin 2, Ireland</td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Wird verwendet, um Facebook-Inhalte zu entsperren.</td>
+</tr>
+<tr>
+<td>Datenschutzerklärung</td>
+<td><a href="https://www.facebook.com/privacy/explanation">https://www.facebook.com/privacy/explanation</a></td>
+</tr>
+<tr>
+<td>Host(s)</td>
+<td>.facebook.com</td>
+</tr>
+</tbody>
+</table>
+<h4 id="google-maps">Google Maps</h4>
+<table tabindex="0" aria-label="Google Maps">
+<thead>
+<tr>
+<th>Name</th>
+<th>Google Maps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland</td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Wird zum Entsperren von Google Maps-Inhalten verwendet.</td>
+</tr>
+<tr>
+<td>Datenschutzerklärung</td>
+<td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+</tr>
+<tr>
+<td>Host(s)</td>
+<td>.google.com</td>
+</tr>
+<tr>
+<td>Cookie Name</td>
+<td>NID</td>
+</tr>
+<tr>
+<td>Cookie Laufzeit</td>
+<td>6 Monate</td>
+</tr>
+</tbody>
+</table>
+<h4 id="instagram">Instagram</h4>
+<table tabindex="0" aria-label="Instagram">
+<thead>
+<tr>
+<th>Name</th>
+<th>Instagram</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Meta Platforms Ireland Limited, 4 Grand Canal Square, Dublin 2, Ireland</td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Wird verwendet, um Instagram-Inhalte zu entsperren.</td>
+</tr>
+<tr>
+<td>Datenschutzerklärung</td>
+<td><a href="https://www.instagram.com/legal/privacy/">https://www.instagram.com/legal/privacy/</a></td>
+</tr>
+<tr>
+<td>Host(s)</td>
+<td>.instagram.com</td>
+</tr>
+<tr>
+<td>Cookie Name</td>
+<td>pigeon_state</td>
+</tr>
+<tr>
+<td>Cookie Laufzeit</td>
+<td>Sitzung</td>
+</tr>
+</tbody>
+</table>
+<h4 id="youtube">YouTube</h4>
+<table tabindex="0" aria-label="YouTube">
+<thead>
+<tr>
+<th>Name</th>
+<th>YouTube</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anbieter</td>
+<td>Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland</td>
+</tr>
+<tr>
+<td>Zweck</td>
+<td>Wird verwendet, um YouTube-Inhalte zu entsperren.</td>
+</tr>
+<tr>
+<td>Datenschutzerklärung</td>
+<td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+</tr>
+<tr>
+<td>Host(s)</td>
+<td>google.com</td>
+</tr>
+<tr>
+<td>Cookie Name</td>
+<td>NID</td>
+</tr>
+<tr>
+<td>Cookie Laufzeit</td>
+<td>6 Monate</td>
+</tr>
+</tbody>
+</table>
+<h3 id="widerruf-der-einwilligung">Widerruf der Einwilligung</h3>
+<p>Sie können über Ihre Browsereinstellungen einzelne Cookies oder den gesamten Cookie-Bestand löschen. Darüber hinaus erhalten Sie Informationen und Anleitungen, wie diese Cookies gelöscht oder deren Speicherung vorab blockiert werden können. Je nach Anbieter Ihres Browsers finden Sie die notwendigen Informationen unter den nachfolgenden Links:</p>
+<ul>
+<li>Cookie-Einstellungen vornehmen</li>
+<li>Mozilla Firefox: <a href="https://support.mozilla.org/de/kb/cookies-loeschen-daten-von-websites-entfernen">https://support.mozilla.org/de/kb/cookies-loeschen-daten-von-websites-entfernen</a></li>
+<li>Internet Explorer: <a href="https://support.microsoft.com/de-de/help/17442/windows-internet-explorer-delete-manage-cookies">https://support.microsoft.com/de-de/help/17442/windows-internet-explorer-delete-manage-cookies</a></li>
+<li>Google Chrome: <a href="https://support.google.com/accounts/answer/61416?hl=de">https://support.google.com/accounts/answer/61416?hl=de</a></li>
+<li>Opera: <a href="http://www.opera.com/de/help">http://www.opera.com/de/help</a></li>
+<li>Safari: <a href="https://support.apple.com/kb/PH17191?locale=de_DE&amp;viewlocale=de_DE">https://support.apple.com/kb/PH17191?locale=de_DE&amp;viewlocale=de_DE</a></li>
+</ul>
+<p>Zusätzlich können Sie standardmäßig das Laden sog. Scripts verhindern. NoScript erlaubt das Ausführen von JavaScript, Java und anderen Plugins nur bei vertrauenswürdigen Domains Ihrer Wahl. Informationen und Anleitungen, wie Sie diese Funktion bearbeiten können, erhalten Sie über den Anbieter Ihres Browsers (z.B. für Mozilla Firefox: <a href="https://addons.mozilla.org/de/firefox/addon/noscript/">https://addons.mozilla.org/de/firefox/addon/noscript/</a>).</p>
+<h3 id="historie-der-einwilligungen">Historie der Einwilligungen</h3>
+<table tabindex="0" aria-label="Historie der Einwilligungen">
+<thead>
+<tr>
+<th>Datum</th>
+<th>Version</th>
+<th>Einwilligungen</th>
+</tr>
+</thead>
+</table>
+<h3 id="empfänger-1">Empfänger</h3>
+<p>Empfänger der Daten sind ggf. technische Dienstleister, die für den Betrieb und die Wartung unserer Website als Auftragsverarbeiter tätig werden. Hierfür haben wir mit den Anbietern die entsprechenden Auftragsverarbeitungsverträge abgeschlossen. Unsere Dienstleister in den Bereichen Hosting der Homepage und Digital Marketing, Strategie, Social Ads und Content Marketing sind:</p>
+<p><span class="offen">[Prüfen, Dienstleister der bisherigen Website, durch den neuen Dienstleister ersetzen: True Digital, Online Marketing Agentur München]</span></p>
+<h2 id="social-media-kanäle">Social-Media-Kanäle</h2>
+<h3 id="xing">XING</h3>
+<h3 id="art-und-zweck-der-verarbeitung-2">Art und Zweck der Verarbeitung</h3>
+<p>Wir unterhalten ein <a href="https://www.xing.com/pages/hungsberggmbh">Unternehmensprofil</a> auf XING. Diese Plattform wird durch New Work SE, Am Strandkai 1, 20457 Hamburg, Deutschland betrieben. Wir unterhalten diese XING-Unternehmensseite, um dort Nutzern bzw. Interessierten als auch Kunden über unser Unternehmen zu informieren. Wir stellen über unser XING-Profil Informationen bereit und bieten Nutzern eine Kommunikationsmöglichkeit mit uns an.</p>
+<p>Um unseren datenschutzrechtlichen Pflichten zu genügen, haben wir mit XING entsprechende Verträge abgeschlossen. Um Ihre Betroffenenrechte geltend zu machen, können Sie XING online kontaktieren oder XING über die Kontaktdaten in der <a href="https://privacy.xing.com/de/datenschutzerklaerung">Datenschutzrichtlinie</a> erreichen.</p>
+<h3 id="rechtsgrundlage-1">Rechtsgrundlage</h3>
+<p>Die Verarbeitung Ihrer personenbezogenen Daten erfolgt auf Grundlage Ihrer Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, die Sie gegenüber XING im Rahmen Ihrer Registrierung erteilt haben. Weitergehende Informationen zur Verarbeitung Ihrer Daten durch XING finden Sie in der <a href="https://privacy.xing.com/de/datenschutzerklaerung">Datenschutzerklärung von XING</a>.</p>
+<h3 id="empfänger-2">Empfänger</h3>
+<p>Sobald Sie unser XING-Unternehmensprofil besuchen, sich mit dieser Seite verbinden oder sich mit dieser Seite beschäftigen, verarbeitet XING personenbezogene Daten. Dadurch gewährt uns XING in anonymisierter Form Einblick und Statistiken, wonach wir über die Arten von Handlungen, die Besucher auf unserer Seite vornehmen, informiert werden. Uns ist es nicht möglich, über diese Informationen Rückschlüsse zu einzelnen Mitgliedern abzuleiten.</p>
+<p>XING verarbeitet zum einen Daten, die Sie aufgrund Ihrer eigenen veröffentlichten Angaben in Ihrem Profil hinterlegt haben. Darüberhinausgehend verarbeitet XING insbesondere Daten darüber, wie Sie mit unserer XING‐Unternehmensseite interagieren.</p>
+<p>Sie haben darüber hinaus die Möglichkeit, die Verarbeitung Ihrer Daten in den Privatsphäre-Einstellungen Ihres Profils zu beschränken. Informationen zu den Privatsphäre-Einstellungen finden Sie hier: <a href="https://privacy.xing.com/de/datenschutzerklaerung/druckversion">Privatsphäre-Einstellungen von XING</a>.</p>
+<h3 id="speicherdauer-1">Speicherdauer</h3>
+<p>XING bewahrt Ihre persönlichen Daten auf, bis Sie Ihr Konto schließen. XING kann bestimmte Informationen (z. B. Arbeitgeberbewertungen) auch über diesen Zeitpunkt hinaus in anonymer Form speichern.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-1">Bereitstellung vorgeschrieben oder erforderlich</h3>
+<p>Die Bereitstellung Ihrer persönlichen Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Sie können jedoch ohne die Bereitstellung Ihrer personenbezogenen Daten nicht mit uns oder unseren Inhalten auf XING interagieren.</p>
+<h3 id="art-und-zweck-der-verarbeitung-3">Art und Zweck der Verarbeitung</h3>
+<p>Wir unterhalten ein <a href="https://www.linkedin.com/company/huengsberg">Unternehmensprofil</a> auf LinkedIn. Diese Plattform wird durch LinkedIn Unlimited Company, Wilton Place, Dublin 2, Ireland betrieben. Wir unterhalten diese LinkedIn- Unternehmensseite, um dort Nutzern bzw. Interessierten als auch Kunden über unser Unternehmen zu informieren. Wir stellen über unser LinkedIn-Profil Informationen bereit und bieten Nutzern eine Kommunikationsmöglichkeit mit uns an.</p>
+<p>Weiterhin weisen wir Sie darauf hin, dass wir als Betreiber eines LinkedIn Unternehmensprofils gemeinsam mit LinkedIn für die Verarbeitung der personenbezogenen Daten der Seitenbesucher verantwortlich sind (Art. 26 DSGVO). Hierzu haben wir mit LinkedIn einen entsprechenden Vertrag zur gemeinsamen Verantwortlichkeit abgeschlossen, in dem die Verteilung der datenschutzrechtlichen Pflichten zwischen uns und LinkedIn festgelegt ist. Diesen Vertrag können Sie <a href="https://legal.linkedin.com/pages-joint-controller-addendum" aria-label="hier: Art und Zweck der Verarbeitung">hier</a> abrufen. Entsprechend diesem Vertrag ist LinkedIn primär für die Beantwortung von Betroffenenanfragen verantwortlich. Um Ihre Betroffenenrechte geltend zu machen, können Sie LinkedIn <a href="https://www.linkedin.com/help/linkedin/ask/PPQ?lang=de">online kontaktieren</a> oder über die Kontaktdaten in der Datenschutzrichtlinie erreichen. Sie können auch den <a href="https://www.linkedin.com/help/linkedin/ask/TSO-DPO">Datenschutzbeauftragten</a> von LinkedIn kontaktieren.</p>
+<p>Zudem können Sie sich in diesem Zusammenhang zur Ausübung Ihrer Betroffenenrechte an uns wenden. Hierzu ist es ausreichend, dass Sie uns über das Kontaktformular oder per E-Mail mit Ihrem Anliegen kontaktieren. Wir leiten in einem solchen Fall Ihre Anfrage an LinkedIn weiter.</p>
+<h3 id="rechtsgrundlage-2">Rechtsgrundlage</h3>
+<p>Die Verarbeitung Ihrer personenbezogenen Daten erfolgt auf Grundlage Ihrer Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, die Sie gegenüber LinkedIn im Rahmen Ihrer Registrierung erteilt haben. Weitergehende Informationen zur Verarbeitung Ihrer Daten durch LinkedIn finden Sie in der <a href="https://www.linkedin.com/legal/privacy-policy?trk=hb_ft_priv">Datenschutzerklärung von LinkedIn</a>.</p>
+<h3 id="empfänger-3">Empfänger</h3>
+<p>Empfänger Ihrer Daten in diesem Kontext ist LinkedIn. Wir können nicht ausschließen, dass bei Aufruf unseres LinkedIn-Unternehmensauftritts ein Drittlandtransfer, z.B. auf Server mit Standort in den USA, erfolgt.</p>
+<h3 id="drittlandtransfer">Drittlandtransfer</h3>
+<p>Bitte beachten Sie, dass gemäß der LinkedIn‐Datenschutzrichtlinie personenbezogene Daten durch LinkedIn auch in den USA oder anderen Drittländer verarbeitet werden. LinkedIn überträgt nach eigenen Angaben personenbezogene Daten dabei nur in Länder, für die ein Angemessenheitsbeschluss der Europäischen Kommission nach Art. 45 DSGVO vorliegt oder auf Grundlage geeigneter Garantien nach Art. 46 DSGVO.</p>
+<h3 id="speicherdauer-2">Speicherdauer</h3>
+<p>LinkedIn bewahrt Ihre persönlichen Daten auf, bis Sie Ihr Konto schließen. LinkedIn kann bestimmte Informationen (z. B. Arbeitgeberbewertungen) auch über diesen Zeitpunkt hinaus in anonymer Form speichern.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-2">Bereitstellung vorgeschrieben oder erforderlich</h3>
+<p>Die Bereitstellung Ihrer persönlichen Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Sie können jedoch ohne die Bereitstellung Ihrer personenbezogenen Daten nicht mit uns oder unseren Inhalten auf LinkedIn interagieren.</p>
+<h3 id="linkedin-insights">LinkedIn-Insights</h3>
+<p>Darüber hinaus wird LinkedIn Informationen darüber verarbeiten, wie Sie mit unserer LinkedIn-Unternehmensseite interagieren, z.B. ob Sie ein Follower unserer Seite sind.</p>
+<p>Die Verarbeitung dieser Daten erfolgt in anonymisierter Form, insbesondere in Gestalt von Statistiken. Hierdurch erhalten wir Erkenntnisse über das Verhalten der Personen, die sich für unsere Seite interessieren (sog. Seiten‐Insights). Mit den Seiten‐Insights stellt LinkedIn uns nur zusammengefasste Seiten‐Insights zur Verfügung – das heißt es ist uns nicht möglich, über diese Informationen Rückschlüsse zu einzelnen Personen zu ziehen.</p>
+<p>Wir haben mit der LinkedIn Ireland Unlimited Company eine Vereinbarung über die Verarbeitung als gemeinsam Verantwortliche getroffen, in der die Verteilung der datenschutzrechtlichen Pflichten zwischen der Provectus Technologies GmbH und LinkedIn festgelegt ist. Diese Vereinbarung können Sie hier <a href="https://legal.linkedin.com/pages-joint-controller-addendum">Joint Controller Addendum</a> abrufen.</p>
+<h3 id="art-und-zweck-der-verarbeitung-4">Art und Zweck der Verarbeitung</h3>
+<p>Wir unterhalten ein <a href="https://www.youtube.com/@Huengsberg">Unternehmensprofil</a> auf YouTube, um Videos bereitzustellen. Betreiber ist die YouTube, LLC, 901 Cherry Ave., San Bruno, CA 94066, USA (nachfolgend „YouTube“). Die YouTube, LLC ist eine Tochtergesellschaft der Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA (nachfolgend „Google“). Wenn Sie YouTube aufrufen, wird eine Verbindung zu den Servern von YouTube bzw. Google hergestellt. Dabei werden je nach Einstellungen verschiedene Daten übertragen (z. B. Ihre IP-Adresse). Wird ein YouTube-Video gestartet, setzt der Anbieter Cookies, das z. B. Ihre IP-Adresse und URL speichert.</p>
+<p>Wenn Sie in Ihrem Google oder YouTube-Account eingeloggt sind, kann YouTube Ihr Surfverhalten Ihnen persönlich zuordnen. Sofern Sie nicht in einem Google oder YouTube-Account angemeldet sind, werden weniger Daten gespeichert. Dennoch speichert Google Daten mit einer eindeutigen Kennung, die mit Ihrem Endgerät, Browser oder App verknüpft sind.</p>
+<p>Weitere Informationen zu Zweck und Umfang der Datenerhebung und ihrer Verarbeitung durch YouTube erhalten Sie in den Datenschutzerklärungen des Anbieters. Dort erhalten Sie auch weitere Informationen zu Ihren diesbezüglichen Rechten und Einstellungsmöglichkeiten zum Schutze Ihrer Privatsphäre: <a href="https://policies.google.com/privacy">Privacy Policy</a>.</p>
+<h3 id="rechtsgrundlage-3">Rechtsgrundlage</h3>
+<p>Die Verarbeitung Ihrer personenbezogenen Daten erfolgt auf Grundlage des berechtigten Interesses nach Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht ausschließlich für Marketingzwecke wie bessere Erreichbarkeit von Zielgruppen, Erhöhung der Sichtbarkeit, Imagebildung, Nutzerinformation und Employer Branding.</p>
+<h3 id="empfänger-4">Empfänger</h3>
+<p>Wir setzen für Betrieb und Wartung unserer Website und für die Auswertung der Cookies technische Dienstleister ein, die als unsere Auftragsverarbeiter tätig werden.</p>
+<p>Weitere Empfänger der Daten ist YouTube, LLC, 901 Cherry Ave., San Bruno, CA 94066, USA. YouTube, LLC setzt die Google LLC in den USA (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA) als Dienstleister ein.</p>
+<h3 id="drittlandtransfer-1">Drittlandtransfer</h3>
+<p>Da der Hauptsitz von Google in den USA ist, kann nicht ausgeschlossen werden, dass die Daten auf Servern von Google in den USA verarbeitet werden. Wir haben mit Google Standardvertragsklauseln der europäischen Kommission abgeschlossen. Für die USA existiert ein Angemessenheitsbeschluss der europäischen Kommission, unter welchen sämtliche nach dem Privacy Shield Framework zertifizierten Unternehmen keine zusätzlichen Garantien treffen müssen. Google LLC ist ein zertifizierter Dienstleister. Die Zertifizierung ist auf der Seite des <a href="https://www.dataprivacyframework.gov/s/participant-search/participant-detail?id=a2zt000000001L5AAI&amp;status=Active">Data Privacy Framework Programms</a> einsehbar.</p>
+<h3 id="speicherdauer-3">Speicherdauer</h3>
+<p>YouTube bewahrt Ihre persönlichen Daten auf, bis Sie Ihr Konto schließen. YouTube kann bestimmte Informationen auch über diesen Zeitpunkt hinaus in anonymer Form speichern.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-3">Bereitstellung vorgeschrieben oder erforderlich</h3>
+<p>Die Bereitstellung Ihrer persönlichen Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Sie können jedoch ohne die Bereitstellung Ihrer personenbezogenen Daten nicht mit uns oder unseren Inhalten auf YouTube interagieren.</p>
+<h2 id="teamviewer-support">TeamViewer-Support</h2>
+<h3 id="art-und-zweck-der-verarbeitung-5">Art und Zweck der Verarbeitung</h3>
+<p>Wir nutzen das Tool TeamViewer Support. Dieses Tool wird durch TeamViewer Germany GmbH, Bahnhofsplatz 2, 73033 Göppingen bereitgestellt. Das TeamViewer Support Tool ermöglicht es uns, auf Ihre Anfrage hin eine Verbindung zu Ihrem Gerät herzustellen. Während dieser Verbindung können wir auf Ihren Bildschirm zugreifen und Maßnahmen zur Fehlerbehebung oder zur Unterstützung bei technischen Angelegenheiten durchführen. Diese Verarbeitung dient dem Zweck, Ihnen im Rahmen der Nutzung unserer Software-Lösungen IT-Support zur Verfügung zu stellen.</p>
+<h3 id="rechtsgrundlage-4">Rechtsgrundlage</h3>
+<p>Die Verarbeitung Ihrer personenbezogenen Daten erfolgt auf Grundlage des Art. 6 Abs. 1 lit. b DSGVO zur Erfüllung unseres Vertrags im Rahmen der Service-Dienstleistungen für unsere Software-Lösungen.</p>
+<h3 id="empfänger-5">Empfänger</h3>
+<p>Die übermittelten Daten während des TeamViewer Support Services werden ausschließlich von autorisiertem Support-Personal verwendet. Diese Personen haben Zugriff auf Ihre Daten, um Ihnen bei technischen Angelegenheiten behilflich zu sein. Sämtliche dieser Mitarbeiter sind zur Geheimhaltung verpflichtet.</p>
+<p>Im Rahmen der Verarbeitung werden Ihre Daten an die TeamViewer Germany GmbH übertragen. Wir haben mit TeamViewer einen Auftragsverarbeitungsvertrag abgeschlossen. Weitergehende Informationen zur Verarbeitung Ihrer Daten im Rahmen des TeamViewer-Support Tools finden Sie unter: <a href="https://www.teamviewer.com/de/datenschutzinformation/">https://www.teamviewer.com/de/datenschutzinformation/</a></p>
+<h3 id="drittlandtransfer-2">Drittlandtransfer</h3>
+<p>Ihre Daten werden grundsätzlich in der EU oder dem EWR verarbeitet. Aufgrund der Server-Infrastruktur von TeamViewer können jedoch Daten in Drittländer übertragen werden. Mit solchen Unterauftragsverarbeitern hat TeamViewer Schutzmaßnahmen (Angemessenheitsbeschluss, Standardvertragsklauseln etc.) ergriffen.</p>
+<h3 id="speicherdauer-4">Speicherdauer</h3>
+<p>Die Daten werden gelöscht, sobald diese für den Zweck der Erhebung nicht mehr erforderlich sind. Dies ist grundsätzlich der Fall, wenn die Support-Leistung für den Nutzer abgeschlossen ist und das Unternehmen den Umständen entnehmen kann, dass der betroffene Sachverhalt abschließend geklärt ist.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-4">Bereitstellung vorgeschrieben oder erforderlich</h3>
+<p>Die Bereitstellung Ihrer persönlichen Daten ist für die Erfüllung unseres Vertrages erforderlich. Wir können ohne die Bereitstellung Ihrer personenbezogenen Daten keinen Support-Dienst durchführen.</p>
+<h2 id="kontaktformular">Kontaktformular</h2>
+<h3 id="art-und-zweck-der-verarbeitung-6">Art und Zweck der Verarbeitung:</h3>
+<p>Die von Ihnen eingegebenen Daten werden zum Zweck der individuellen Kommunikation mit Ihnen gespeichert. Hierfür ist die Angabe einer validen E-Mail-Adresse sowie Ihres Namens erforderlich. Diese dient der Zuordnung der Anfrage und der anschließenden Beantwortung derselben. Die Angabe weiterer Daten ist optional.</p>
+<h3 id="rechtsgrundlage-5">Rechtsgrundlage:</h3>
+<p>Die Verarbeitung der in das Kontaktformular eingegebenen Daten erfolgt auf der Grundlage eines berechtigten Interesses (Art 6 Abs. 1 lit. f DSGVO).</p>
+<p>Durch Bereitstellung des Kontaktformulars möchten wir Ihnen eine unkomplizierte Kontaktaufnahme ermöglichen. Ihre gemachten Angaben werden zum Zwecke der Bearbeitung der Anfrage sowie für mögliche Anschlussfragen gespeichert.</p>
+<p>Sofern Sie mit uns Kontakt aufnehmen, um ein Angebot zu erfragen, erfolgt die Verarbeitung der in das Kontaktformular eingegebenen Daten zur Durchführung vorvertraglicher Maßnahmen (Art 6 Abs. 1 lit. b DSGVO).</p>
+<h3 id="empfänger-6">Empfänger:</h3>
+<p>Empfänger der Daten sind Auftragsverarbeiter. Empfänger der Anfragen über das Kontaktformular ist das HÜNGSBERG Vertriebsteam, welches die Anfragen ggf. an einen anderen internen Fachbereich weiterleitet.</p>
+<h3 id="speicherdauer-5">Speicherdauer:</h3>
+<p>Daten werden spätestens 6 Monate nach Bearbeitung der Anfrage gelöscht.</p>
+<p>Sofern es zu einem Vertragsverhältnis kommt, unterliegen wir den gesetzlichen Aufbewahrungsfristen nach HGB und löschen Ihre Daten nach Ablauf dieser Fristen.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-5">Bereitstellung vorgeschrieben oder erforderlich:</h3>
+<p>Die Bereitstellung Ihrer personenbezogenen Daten erfolgt freiwillig. Wir können Ihre Anfrage jedoch nur bearbeiten, sofern Sie uns Ihren Namen, Ihre E-Mail-Adresse und den Grund der Anfrage mitteilen.</p>
+<h2 id="kommentarfunktion">Kommentarfunktion</h2>
+<h3 id="art-und-zweck-der-verarbeitung-7">Art und Zweck der Verarbeitung:</h3>
+<p>Wenn Nutzer Kommentare auf unserer Website hinterlassen, werden neben diesen Angaben auch der Zeitpunkt ihrer Erstellung und der zuvor durch den Websitebesucher gewählte Nutzername gespeichert. Dies dient unserer Sicherheit, da wir für widerrechtliche Inhalte auf unserer Webseite belangt werden können, auch wenn diese durch Benutzer erstellt wurden.</p>
+<h3 id="rechtsgrundlage-6">Rechtsgrundlage:</h3>
+<p>Die Verarbeitung der als Kommentar eingegebenen Daten erfolgt auf der Grundlage eines berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO). Durch Bereitstellung der Kommentarfunktion möchten wir Ihnen eine unkomplizierte Interaktion ermöglichen. Ihre gemachten Angaben werden zum Zwecke der Bearbeitung der Anfrage sowie für mögliche Anschlussfragen gespeichert.</p>
+<h3 id="empfänger-7">Empfänger:</h3>
+<p>Empfänger der Daten sind ggf. Auftragsverarbeiter.</p>
+<h3 id="drittlandtransfer-3">Drittlandtransfer:</h3>
+<p>Die erhobenen Daten werden ausschließlich in Deutschland gespeichert und verarbeitet.</p>
+<h3 id="speicherdauer-6">Speicherdauer:</h3>
+<p>Die Daten werden gelöscht, sobald diese für den Zweck der Erhebung nicht mehr erforderlich sind. Dies ist grundsätzlich der Fall, wenn die Kommunikation mit dem Nutzer abgeschlossen ist und das Unternehmen den Umständen entnehmen kann, dass der betroffene Sachverhalt abschließend geklärt ist. Wir behalten uns die Löschung ohne Angaben von Gründen und ohne vorherige oder nachträgliche Information vor.</p>
+<p>Außerdem können Sie Ihren Kommentar jederzeit durch uns löschen lassen. Schreiben Sie dafür bitte eine E-Mail an den unten aufgeführten Datenschutzbeauftragten bzw. die für den Datenschutz zuständige Person und übermitteln den Link zu Ihrem Kommentar sowie zu Identifikationszwecken die bei der Erstellung des Kommentars verwendete E-Mail-Adresse.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-6">Bereitstellung vorgeschrieben oder erforderlich:</h3>
+<p>Die Bereitstellung Ihrer personenbezogenen Daten erfolgt freiwillig. Ohne die Bereitstellung Ihrer personenbezogenen Daten können wir Ihnen keinen Zugang zu unserer Kommentarfunktion gewähren.</p>
+<h2 id="bewerbungsverfahren">Bewerbungsverfahren</h2>
+<h3 id="art-und-zweck-der-verarbeitung-8">Art und Zweck der Verarbeitung:</h3>
+<p>Sie können uns Ihre Bewerbung via E-Mail übermitteln. Die von Ihnen zur Verfügung gestellten Daten werden wir ausschließlich zur Bewertung der fachlichen Eignung und zur Kontaktaufnahme mit Ihnen verarbeiten.</p>
+<h3 id="rechtsgrundlage-7">Rechtsgrundlage:</h3>
+<p>Die Verarbeitung erfolgt zur Entscheidung über die Begründung eines Beschäftigungsverhältnisses (§26 Abs. 1 BDSG) Weiterhin können wir personenbezogene Daten über Sie verarbeiten, soweit dies zur Abwehr von geltend gemachten Rechtsansprüchen gegen uns erforderlich ist. Rechtsgrundlage ist dabei Art. 6 Abs. 1 lit. f DSGVO, das berechtigte Interesse dabei ist beispielsweise eine Beweispflicht in einem Verfahren nach dem Allgemeinen Gleichbehandlungsgesetz (AGG).</p>
+<p>Sollten Sie in die Aufnahme unseres Talentpools ausdrücklich zugestimmt haben, können wir Ihre personenbezogenen Daten auf Grundlage Ihrer Einwilligung gem. Art. 6 Abs. 1 lit. a) DSGVO für künftige Stellenausschreibungen in unserem Unternehmen berücksichtigen. Darüber hinaus verarbeiten wir mit Ihrer Einwilligung Ihre Daten, um Ihnen Benachrichtigungen über neue Stellenausschreibungen oder andere Karrieremöglichkeiten zu senden, die für Sie von Interesse sein könnten.</p>
+<h3 id="empfänger-8">Empfänger:</h3>
+<p>Innerhalb des Unternehmens erhalten diejenigen Stellen Zugriff auf ihre Daten, die diese zur Erfüllung der vertraglichen, gesetzlichen und aufsichtsrechtlichen Pflichten sowie zur Wahrung berechtigter Interessen benötigen.</p>
+<h3 id="speicherdauer-7">Speicherdauer:</h3>
+<p>Im Falle einer Ablehnung Ihrer Bewerbung durch uns erfolgt die Löschung sechs Monate nach Bekanntgabe der Entscheidung. Sofern es zu einem Beschäftigungsverhältnis kommt, werden die Bewerbungsunterlagen mindestens für den Zeitraum der Beschäftigung abgelegt.</p>
+<p>Wenn Sie in die weitere Speicherung Ihrer personenbezogenen Daten eingewilligt haben, werden wir Ihre Daten in unserem Bewerberpool übernehmen. Dort werden sie ein Jahr nach Einholung oder Erneuerung Ihrer Einwilligung gelöscht, je nachdem was später eintritt.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-7">Bereitstellung vorgeschrieben oder erforderlich:</h3>
+<p>Die Bereitstellung der personenbezogenen Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Allerdings ist ohne die Angabe eine Bearbeitung der Bewerbung nicht möglich.</p>
+<h3 id="widerruf-der-einwilligung-1">Widerruf der Einwilligung:</h3>
+<p>Die Einwilligung zur Speicherung Ihrer persönlichen Daten und ihrer Nutzung für das Bewerbungsverfahren können Sie jederzeit widerrufen. Der Widerruf kann über eine E-Mail bei der für den Datenschutz zuständigen Person beantragt werden.</p>
+<h2 id="newsletter">Newsletter</h2>
+<h3 id="art-und-zweck-der-verarbeitung-9">Art und Zweck der Verarbeitung:</h3>
+<p>Für die Zustellung unseres Newsletters erheben wir personenbezogene Daten, die über eine Eingabemaske an uns übermittelt werden. Für eine wirksame Registrierung benötigen wir eine valide E-Mail-Adresse. Um zu überprüfen, dass eine Anmeldung tatsächlich durch den Inhaber einer E-Mail-Adresse erfolgt, setzen wir das „Double-Opt-in“-Verfahren ein. Hierzu protokollieren wir die Anmeldung zum Newsletter, den Versand einer Bestätigungsmail und den Eingang der hiermit angeforderten Antwort. Weitere Daten werden nicht erhoben.</p>
+<h3 id="rechtsgrundlage-8">Rechtsgrundlage:</h3>
+<p>Auf Grundlage Ihrer ausdrücklich erteilten Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), übersenden wir Ihnen regelmäßig unseren Newsletter bzw. vergleichbare Informationen per E-Mail an Ihre angegebene E-Mail-Adresse. Die Einwilligung zur Speicherung Ihrer persönlichen Daten und ihrer Nutzung für den Newsletter-Versand können Sie jederzeit mit Wirkung für die Zukunft widerrufen. In jedem Newsletter findet sich dazu ein entsprechender Link. Außerdem können Sie sich jederzeit auch direkt auf dieser Website abmelden oder uns Ihren Widerruf über die am Ende dieser Datenschutzhinweise angegebene Kontaktmöglichkeit mitteilen.</p>
+<h3 id="speicherdauer-8">Speicherdauer:</h3>
+<p>Die Daten werden in diesem Zusammenhang nur verarbeitet, solange die entsprechende Einwilligung vorliegt. Danach werden sie gelöscht.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-8">Bereitstellung vorgeschrieben oder erforderlich:</h3>
+<p>Die Bereitstellung Ihrer personenbezogenen Daten erfolgt freiwillig, allein auf Basis Ihrer Einwilligung. Ohne bestehende Einwilligung können wir Ihnen unseren Newsletter leider nicht zusenden.</p>
+<h3 id="widerruf-der-einwilligung-2">Widerruf der Einwilligung:</h3>
+<p>Die Einwilligung zur Speicherung Ihrer persönlichen Daten und ihrer Nutzung für den Newsletter-Versand können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Die Abmeldung kann über den in jeder E-Mail enthaltenen Link oder beim unten aufgeführten Datenschutzbeauftragten bzw. der für den Datenschutz zuständigen Person beantragt werden.</p>
+<h2 id="verwendung-von-google-analytics">Verwendung von Google Analytics</h2>
+<h3 id="art-und-zweck-der-verarbeitung-10">Art und Zweck der Verarbeitung:</h3>
+<p>Diese Website benutzt Google Analytics, einen Webanalysedienst der Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043 USA (nachfolgend: „Google“). Google Analytics verwendet sog. „Cookies“, also Textdateien, die auf Ihrem Computer gespeichert werden und die eine Analyse der Benutzung der Webseite durch Sie ermöglichen. Die durch das Cookie erzeugten Informationen über Ihre Benutzung dieser Webseite werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert. Aufgrund der Aktivierung der IP-Anonymisierung auf diesen Webseiten, wird Ihre IP-Adresse von Google jedoch innerhalb von Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zuvor gekürzt. Nur in Ausnahmefällen wird die volle IP-Adresse an einen Server von Google in den USA übertragen und dort gekürzt. Im Auftrag des Betreibers dieser Website wird Google diese Informationen benutzen, um Ihre Nutzung der Webseite auszuwerten, um Reports über die Webseitenaktivitäten zusammenzustellen und um weitere mit der Websitenutzung und der Internetnutzung verbundene Dienstleistungen gegenüber dem Webseitenbetreiber zu erbringen. Die im Rahmen von Google Analytics von Ihrem Browser übermittelte IP-Adresse wird nicht mit anderen Daten von Google zusammengeführt.</p>
+<p>Die Zwecke der Datenverarbeitung liegen in der Auswertung der Nutzung der Website und in der Zusammenstellung von Reports über Aktivitäten auf der Website. Auf Grundlage der Nutzung der Website und des Internets sollen dann weitere verbundene Dienstleistungen erbracht werden.</p>
+<h3 id="rechtsgrundlage-9">Rechtsgrundlage:</h3>
+<p>Die Verarbeitung der Daten erfolgt auf Grundlage einer Einwilligung des Nutzers (Art. 6 Abs. 1 lit. a DSGVO).</p>
+<h3 id="empfänger-9">Empfänger:</h3>
+<p>Empfänger der Daten ist Google als Auftragsverarbeiter. Hierfür haben wir mit Google den entsprechenden Auftragsverarbeitungsvertrag abgeschlossen.</p>
+<h3 id="speicherdauer-9">Speicherdauer:</h3>
+<p>Die Löschung der Daten erfolgt, sobald diese für unsere Aufzeichnungszwecke nicht mehr erforderlich sind.</p>
+<table tabindex="0" aria-label="Speicherdauer:">
+<thead>
+<tr>
+<th>Name des Cookies</th>
+<th>Zweck-Beschreibung</th>
+<th>Speicherdauer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>_ga</td>
+<td>Registriert eine eindeutige ID, die verwendet wird, um statistische Daten dazu, wie der Besucher die Website nutzt, zu generieren.</td>
+<td>2 Jahre</td>
+</tr>
+<tr>
+<td>_gat</td>
+<td>Wird von Google Analytics verwendet, um die Anforderungsrate einzuschränken</td>
+<td>1 Tag</td>
+</tr>
+<tr>
+<td>_gid</td>
+<td>Registriert die eindeutige ID, die verwendet wird, um statistische Daten dazu, wie der Besucher die Website nutzt, zu generieren</td>
+<td>1 Tag</td>
+</tr>
+<tr>
+<td>ads/ga-audiences</td>
+<td>Nicht klassifiziert</td>
+<td>nur für die Dauer der Nutzung</td>
+</tr>
+</tbody>
+</table>
+<h3 id="drittlandtransfer-4">Drittlandtransfer:</h3>
+<p>Die durch das Cookie erzeugten Informationen über Ihre Benutzung dieser Website werden in der Regel an einen Server von Google in den USA übertragen und dort gespeichert. Es besteht ein Angemessenheitsbeschluss der Europäischen Kommission (Zertifizierung Privacy Framework). Wir haben darüber hinaus mit der Google LLC sog. Standardvertragsklauseln abgeschlossen.</p>
+<h3 id="bereitstellung-vorgeschrieben-oder-erforderlich-9">Bereitstellung vorgeschrieben oder erforderlich:</h3>
+<p>Die Bereitstellung Ihrer personenbezogenen Daten erfolgt freiwillig, allein auf Basis Ihrer Einwilligung. Sofern Sie den Zugriff unterbinden, kann es hierdurch zu Funktionseinschränkungen auf der Website kommen.</p>
+<h3 id="widerruf-der-einwilligung-3">Widerruf der Einwilligung:</h3>
+<p>Sie können die Speicherung der Cookies durch eine entsprechende Einstellung Ihrer Browser-Software verhindern; wir weisen Sie jedoch darauf hin, dass Sie in diesem Fall gegebenenfalls nicht sämtliche Funktionen dieser Website vollumfänglich werden nutzen können. Sie können darüber hinaus die Erfassung der durch das Cookie erzeugten und auf Ihre Nutzung der Webseite bezogenen Daten (inkl. Ihrer IP-Adresse) an Google sowie die Verarbeitung dieser Daten durch Google verhindern, indem sie das unter dem folgenden Link verfügbare Browser-Plugin herunterladen und installieren: <a href="http://tools.google.com/dlpage/gaoptout?hl=de">Browser Add On zur Deaktivierung von Google Analytics</a>.</p>
+<p>Zusätzlich oder als Alternative zum Browser-Add-On können Sie das Tracking durch Google Analytics auf unseren Seiten unterbinden, indem Sie diesen Link anklicken. Dabei wird ein Opt-out-Cookie auf Ihrem Gerät installiert. Damit wird die Erfassung durch Google Analytics für diese Website und für diesen Browser zukünftig verhindert, so lange das Cookie in Ihrem Browser installiert bleibt.</p>
+<h3 id="profiling">Profiling:</h3>
+<p>Mit Hilfe des Tracking-Tools Google Analytics kann das Verhalten der Besucher der Webseite bewertet und die Interessen analysiert werden. Hierzu erstellen wir ein pseudonymes Nutzerprofil.</p>
+<h2 id="google-adwords">Google AdWords</h2>
+<h3 id="art-und-zweck-der-verarbeitung-11">Art und Zweck der Verarbeitung:</h3>
+<p>Unsere Webseite nutzt das Google Conversion-Tracking. Betreibergesellschaft der Dienste von Google AdWords ist die Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA. Sind Sie über eine von Google geschaltete Anzeige auf unsere Webseite gelangt, wird von Google Adwords ein Cookie auf Ihrem Rechner gesetzt. Das Cookie für Conversion-Tracking wird gesetzt, wenn ein Nutzer auf eine von Google geschaltete Anzeige klickt.</p>
+<p>Besucht der Nutzer bestimmte Seiten unserer Website und das Cookie ist noch nicht abgelaufen, können wir und Google erkennen, dass der Nutzer auf die Anzeige geklickt hat und zu dieser Seite weitergeleitet wurde. Jeder Google AdWords-Kunde erhält ein anderes Cookie. Cookies können somit nicht über die Websites von AdWords-Kunden nachverfolgt werden. Die mithilfe des Conversion-Cookies eingeholten Informationen dienen dazu, Conversion-Statistiken für AdWords-Kunden zu erstellen, die sich für Conversion-Tracking entschieden haben. Die Kunden erfahren die Gesamtanzahl der Nutzer, die auf ihre Anzeige geklickt haben und zu einer mit einem Conversion-Tracking-Tag versehenen Seite weitergeleitet wurden. Sie erhalten jedoch keine Informationen, mit denen sich Nutzer persönlich identifizieren lassen.</p>
+<h3 id="rechtsgrundlage-10">Rechtsgrundlage:</h3>
+<p>Rechtsgrundlage für die Einbindung von Google AdWords und dem damit verbundenen Datentransfer zu Google ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</p>
+<h3 id="empfänger-10">Empfänger:</h3>
+<p>Bei jedem Besuch unsere Webseite werden personenbezogene Daten, einschließlich Ihrer IP-Adresse an Google in die USA übertragen. Diese personenbezogenen Daten werden durch Google gespeichert. Google gibt diese über das technische Verfahren erhobenen personenbezogenen Daten unter Umständen an Dritte weiter.</p>
+<p>Unser Unternehmen enthält keine Informationen von Google, mittels derer die betroffene Person identifiziert werden könnte.</p>
+<h3 id="speicherdauer-10">Speicherdauer:</h3>
+<p>Diese Cookies verlieren nach 30 Tagen ihre Gültigkeit und dienen nicht der persönlichen Identifizierung.</p>
+<h3 id="widerruf-der-einwilligung-4">Widerruf der Einwilligung:</h3>
+<p>Möchten Sie nicht am Tracking teilnehmen, können Sie das hierfür erforderliche Setzen eines Cookies ablehnen – etwa per Browser-Einstellung, die das automatische Setzen von Cookies generell deaktiviert oder Ihren Browser so einstellen, dass Cookies von der Domain „googleleadservices.com“ blockiert werden.</p>
+<p>Bitte beachten Sie, dass Sie die Opt-out-Cookies nicht löschen dürfen, solange Sie keine Aufzeichnung von Messdaten wünschen. Haben Sie alle Ihre Cookies im Browser gelöscht, müssen Sie das jeweilige Opt-out Cookie erneut setzen.</p>
+<h3 id="ssl-verschlüsselung">SSL-Verschlüsselung</h3>
+<p>Um die Sicherheit Ihrer Daten bei der Übertragung zu schützen, verwenden wir dem aktuellen Stand der Technik entsprechende Verschlüsselungsverfahren (z. B. SSL) über HTTPS.</p>
+<h3 id="änderung-unserer-datenschutzbestimmungen">Änderung unserer Datenschutzbestimmungen</h3>
+<p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, damit sie stets den aktuellen rechtlichen Anforderungen entspricht oder um Änderungen unserer Leistungen in der Datenschutzerklärung umzusetzen, z.B. bei der Einführung neuer Services. Für Ihren erneuten Besuch gilt dann die neue Datenschutzerklärung.</p>
+<h3 id="fragen-zum-datenschutz-und-vertrauliche-fragen-an-den-datenschutzbeauftragten">Fragen zum Datenschutz und vertrauliche Fragen an den Datenschutzbeauftragten</h3>
+<p>Wenn Sie allgemeine Fragen zum Datenschutz, z.B. zum ADV Vertrag haben, wenden Sie sich bitte per E-Mail direkt an den für den Datenschutz verantwortlichen Bereich in unserer unter: <a href="mailto:datenschutz@huengsberg.com">datenschutz@huengsberg.com</a></p>
+<p>Für <strong>vertrauliche Anfragen</strong> zum Thema Datenschutz, wenden Sie sich bitte per E-Mail direkt an unseren externen Datenschutzbeauftragten:</p>
+<p>Datenschutzbeauftragte der Hüngsberg GmbH c/o activeMind AG Potsdamer Straße 3 80802 München Telefon: +49 (0) 89 418560170 <a href="mailto:huengsberg@activemind.de">huengsberg@activemind.de</a></p>
+<p><em>Die Datenschutzerklärung wurde mit dem</em>*<a href="https://www.activemind.de/datenschutz/generatoren/datenschutzerklaerung/">Datenschutzerklärungs-Generator der activeMind AG erstellt</a> (Version 2018-06-22).*</p>
+<h2 id="wordfence">Wordfence</h2>
+<p>Wir haben Wordfence auf dieser Website eingebunden. Anbieter ist Defiant Inc., Defiant, Inc., 800 5th Ave Ste 4100, Seattle, WA 98104, USA (nachfolgend „Wordfence“). Wordfence dient dem Schutz unserer Website vor unerwünschten Zugriffen oder bösartigen Cyberattacken. Zu diesem Zweck stellt unsere Website eine dauerhafte Verbindung zu den Servern von Wordfence her, damit Wordfence seine Datenbanken mit den auf unserer Website getätigten Zugriffen abgleichen und ggf. blockieren kann. Die Verwendung von Wordfence erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an einem möglichst effektiven Schutz seiner Website vor Cyberattacken. Sofern eine entsprechende Einwilligung abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TTDSG, soweit die Einwilligung die Speicherung von Cookies oder den Zugriff auf Informationen im Endgerät des Nutzers (z. B. Device-Fingerprinting) im Sinne des TTDSG umfasst. Die Einwilligung ist jederzeit widerrufbar. Die Datenübertragung in die USA wird auf die Standardvertragsklauseln der EU-Kommission gestützt.</p>
+<p>Details finden Sie hier: <a href="https://www.wordfence.com/help/general-data-protection-regulation/">https://www.wordfence.com/help/general-data-protection-regulation/</a></p>
+<p><strong>Auftragsverarbeitung</strong> Wir haben einen Vertrag über Auftragsverarbeitung (AVV) zur Nutzung des oben genannten Dienstes geschlossen. Hierbei handelt es sich um einen datenschutzrechtlich vorgeschriebenen Vertrag, der gewährleistet, dass dieser die personenbezogenen Daten unserer Websitebesucher nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeitet. Quelle:<a href="https://www.e-recht24.de">eRecht24.de</a></p>
+<h2 id="webinare-über-zoom">Webinare über Zoom</h2>
+<h3 id="art-und-zweck-der-verarbeitung-12">Art und Zweck der Verarbeitung:</h3>
+<p><strong>Anmeldung:</strong></p>
+<p>Die bei der Anmeldung angegebenen personenbezogenen Daten (Name, Mail-Adresse, etc.) werden ausschließlich für die Durchführung des Webinars verarbeitet.</p>
+<p><strong>Durchführung:</strong></p>
+<p>Zur Durchführung der live stattfindenden Webinare nutzen wir die Webinar-Lösung von Zoom Inc. Im Nachgang an das Webinar stellen wir den Teilnehmern die Aufzeichnung des Webinars, Präsentation sowie weiterführende Informationen zur Verfügung.</p>
+<p>Eine ausführliche Aufstellung der Kategorien der von Zoom Inc. erfassten und verarbeiteten Daten, sowie den jeweiligen genauen Zweck der Verarbeitung finden Sie unter <a href="https://www.zoom.com/en/trust/privacy/privacy-statement/">https://www.zoom.com/en/trust/privacy/privacy-statement/</a></p>
+<p><strong>Folgende personenbezogene Daten können Gegenstand der Verarbeitung sein:</strong></p>
+<ul>
+<li>Angaben zum Benutzer: Anzeigename, E-Mail-Adresse, IP-Adresse</li>
+<li>Meeting-Metadaten: z. B. Datum, Start- und Endzeit, Meeting-ID, Telefonnummer, Ort</li>
+</ul>
+<p>Zoom Inc. bietet Administratoren die Möglichkeit, umfangreiche datenschutzrelevante Einstellungen zu treffen. Das Tool wird von uns so konfiguriert, dass nur die personenbezogenen Daten, die für die Durchführung des Webinars zwingend notwendig sind, verarbeitet werden und die erhobenen Daten bestmöglich geschützt sind. Dadurch ermöglichen wir einen möglichst datenschutz-freundlichen und sicheren Einsatz.</p>
+<p>Die Gewährleistung eines akzeptablen Datenschutzniveaus wird über eine systemseitig erzwungene Ende-zu-Ende-Verschlüsselung realisiert. Hierdurch wird die Übertragung von Daten an den Diensterbringer auf die durch den Nutzer angegebenen Daten im Zuge der Registrierung und die mit der Teilnahme am Seminar verbundenen Metadaten beschränkt. Der registrierte Nutzer ist grundsätzlich selbst dafür verantwortlich, welche Daten er über sich im Zuge der Registrierung preisgibt. Eine pseudonyme Nutzung ist grundsätzlich möglich. Eine Aufzeichnung erfolgt allerdings ohne die Aufzeichnung von Ton, Bild und Namen der Teilnehmer.</p>
+<p><em><strong>Rechtsgrundlage:</strong></em></p>
+<p>Der Einsatz der Webinare über Zoom erfolgt auf der Grundlage eines berechtigten Interesses, an der praktikablen und anwenderfreundlichen Durchführung des Webinars unter Einbeziehung einer guten Nutzererfahrung zwecks Mandantenakquise und Außendarstellung des Unternehmens.</p>
+<p><strong>Empfänger:</strong></p>
+<p>Empfänger sind auch technische Dienstleister für die Anmeldeverwaltung im Rahmen einer Auftragsverarbeitung. Im Fall der von Zoom Inc., 55 Almaden Blvd, Suite 600, San Jose, CA 95113</p>
+<p><em><strong>Drittlandtransfer:</strong></em></p>
+<p>Eine Verarbeitung findet auch außerhalb der EU, namentlich in USA statt. Es bestehen Garantien in Form von abgeschlossenen Standardvertragsklauseln.</p>
+<p><strong>Speicherdauer:</strong></p>
+<p>Daten werden durch uns nur im Rahmen der jeweiligen Live-Session erhoben. Die systemseitige über Zoom Inc. ermöglichte Aufzeichnung wird für alle Teilnehmer unterbunden. Anmeldedaten werden nach Zweckfortfall gelöscht. Die erfolgt in der Regel nach einer Speicherdauer von maximal sechs Monaten in unserem System.</p>
+<p><strong>Bereitstellung vorgeschrieben oder erforderlich:</strong></p>
+<p>Die Bereitstellung Ihrer personenbezogenen Daten erfolgt freiwillig. Wir können das Webinar nur anbieten, sofern wir die damit verbundene Verarbeitung durchführen können.</p>
+<p><strong>Widerspruch</strong>:</p>
+<p>Lesen Sie dazu die Informationen über Ihr Widerspruchsrecht weiter unten.</p>
+<h3 id="ansehen-von-webinar-aufzeichnung">Ansehen von Webinar-Aufzeichnung</h3>
+<p><em><strong>Zweck und Rechtsgrundlage</strong></em></p>
+<p>Ihre Daten werden ausschließend dazu verwendet, Ihnen Zugang zu der Aufzeichnung des Webinars zu geben.</p>
+<p>Um zu überprüfen, dass ein Zugang tatsächlich durch den Inhaber einer E-Mail Adresse erfolgt, setzten wir bei einer Online-Anmeldung das „Double-Opt-in“ Verfahren (DOI-Verfahren) ein. Dies bedeutet, dass sie im Anschluss an Ihre Anmeldung eine E-Mail erhalten, in der Sie Ihre Anmeldung erneut bestätigen müssen.</p>
+<p>Zum Zeitpunkt der DOI-Bestätigung werden zudem folgende Daten gespeichert</p>
+<ul>
+<li>Ort, Datum und Uhrzeit der Anmeldung</li>
+<li>IP-Adresse</li>
+<li>E-Mail-Adresse</li>
+<li>Anrede, Vorname, Nachname</li>
+</ul>
+<p>Rechtsgrundlage für diese Verarbeitung ist Ihre Einwilligung, Art. 6 Abs. 1 lit. a) DSGVO</p>
+<p><em><strong>Empfänger der Daten</strong></em></p>
+<p>Im Rahmen der Anmeldung für das Abrufen der Videos und des Versands der Aufzeichnungen setzen wir Zoom Inc., 55 Almaden Blvd, Suite 600, San Jose, CA 95113 ein. Wir setzten für die Wartung der Website Dienstleister ein, die als unsere Auftragsverarbeiter tätig werden Darüber hinaus werden Ihre Daten nicht weitergegeben.</p>
+<p>Sämtliche Dienstleister sind vertraglich dazu verpflichtet, Ihre Daten vertraulich zu behandeln.</p>
+<p><em><strong>Speicherdauer</strong></em></p>
+<p>Die Daten werden nur so lange gespeichert, wie der Verwendungszweck und Ihre Einwilligung gegeben sind.</p>
+<p><em><strong>Bereitstellung vorgeschrieben oder erforderlich</strong></em></p>
+<p>Die Bereitstellung Ihrer personenbezogenen Daten erfolgt freiwillig, allein auf Basis Ihrer Einwilligung. Ohne bestehende Einwilligung können wir Ihnen unsere Webinar-Aufzeichnung leider nicht zusenden.</p>
+<p><strong>Widerruf der Einwilligung</strong></p>
+<h2 id="information-über-ihr-widerspruchsrecht-nach-art-21-dsgvo">Information über Ihr Widerspruchsrecht nach Art. 21 DSGVO</h2>
+<h3 id="einzelfallbezogenes-widerspruchsrecht">Einzelfallbezogenes Widerspruchsrecht</h3>
+<h3 id="der-widerspruch-kann-formfrei-mit-dem-betreff-widerspruch-unter-angabe-ihres-namens-ihrer-adresse-oder-anderer-identifikationsmerkmale-erfolgen-an">Der Widerspruch kann formfrei mit dem Betreff „Widerspruch“ unter Angabe Ihres Namens, Ihrer Adresse oder anderer Identifikationsmerkmale erfolgen an:</h3>
+<p>Hüngsberg GmbH information &amp; communication Lilienthalstraße 29 85399 Hallbergmoos E-Mail: <a href="mailto:datenschutz@huengsberg.com">datenschutz@huengsberg.com</a></p>
+<h2 id="weitere-datenschutzinformationen">Weitere Datenschutzinformationen</h2>
+<ul>
+<li><a href="/huengsberg-vorschau-intern/datenschutz/bewerber">Datenschutzinformation für Bewerber</a></li>
+<li><a href="/huengsberg-vorschau-intern/datenschutz/verarbeitung">Unser Umgang mit Ihren Daten und Ihre Rechte</a></li>
+<li><a href="/huengsberg-vorschau-intern/barrierefreiheit">Erklärung zur Barrierefreiheit</a></li>
+</ul>
+</div></div></div></main><footer id="kontakt" class="rahmen-dunkel bg-graphit px-5 pb-8 pt-12 text-white sm:px-6 lg:pt-16"><div class="mx-auto flex max-w-inhalt flex-col gap-10"><div class="grid gap-8 text-base sm:grid-cols-2 lg:grid-cols-4"><div class="flex flex-col gap-2"><strong class="text-[17px]">Lösungen</strong><ul class="flex flex-col gap-2"><li><a href="/huengsberg-vorschau-intern/loesungen/edidax" class="text-white underline underline-offset-3 hover:text-gruen-400">ediDAX</a></li><li><a href="/huengsberg-vorschau-intern/loesungen/cleardax" class="text-white underline underline-offset-3 hover:text-gruen-400">clearDAX</a></li><li><a href="/huengsberg-vorschau-intern/loesungen/webdax" class="text-white underline underline-offset-3 hover:text-gruen-400">webDAX</a></li><li><a href="/huengsberg-vorschau-intern/loesungen/e-rechnung" class="text-white underline underline-offset-3 hover:text-gruen-400">E-Rechnung</a></li><li><a href="/huengsberg-vorschau-intern/loesungen/cad" class="text-white underline underline-offset-3 hover:text-gruen-400">CAD-Lösungen</a></li><li><a href="/huengsberg-vorschau-intern/branchen" class="text-white underline underline-offset-3 hover:text-gruen-400">Branchen</a></li></ul></div><div class="flex flex-col gap-2"><strong class="text-[17px]">Unternehmen</strong><ul class="flex flex-col gap-2"><li><a href="/huengsberg-vorschau-intern/unternehmen/ueber-uns" class="text-white underline underline-offset-3 hover:text-gruen-400">Über uns</a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/fakten" class="text-white underline underline-offset-3 hover:text-gruen-400">Zahlen und Fakten</a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/partner" class="text-white underline underline-offset-3 hover:text-gruen-400">Partner</a></li><li><a href="/huengsberg-vorschau-intern/unternehmen/karriere" class="text-white underline underline-offset-3 hover:text-gruen-400">Karriere</a></li><li><a href="/huengsberg-vorschau-intern/downloads" class="text-white underline underline-offset-3 hover:text-gruen-400">Downloads</a></li></ul></div><div class="flex flex-col gap-2"><strong class="text-[17px]">Wissen</strong><ul class="flex flex-col gap-2"><li><a href="/huengsberg-vorschau-intern/wissen/fachartikel" class="text-white underline underline-offset-3 hover:text-gruen-400">Fachartikel</a></li><li><a href="/huengsberg-vorschau-intern/wissen/webinare" class="text-white underline underline-offset-3 hover:text-gruen-400">Webinare</a></li><li><a href="/huengsberg-vorschau-intern/newsletter" class="text-white underline underline-offset-3 hover:text-gruen-400">Newsletter</a></li><li><a href="/huengsberg-vorschau-intern/kontakt" class="text-white underline underline-offset-3 hover:text-gruen-400">Kontakt</a></li></ul></div><address class="flex flex-col gap-2 not-italic"><strong class="text-[17px]">Kontakt</strong><span>HÜNGSBERG GmbH</span><span>Lilienthalstraße 29</span><span>85399 Hallbergmoos</span><a href="tel:+4981195920" class="font-mono text-white underline underline-offset-3 hover:text-gruen-400">+49 811 9592-0</a><a href="mailto:info@huengsberg.com" class="font-mono text-white underline underline-offset-3 hover:text-gruen-400">info@huengsberg.com</a></address></div><div class="flex flex-wrap gap-x-6 gap-y-3 border-t border-white/30 pt-5 text-[15px]"><span>© 2026 HÜNGSBERG GmbH · EDI und CAD seit über 45 Jahren</span><ul class="flex flex-wrap gap-x-6 gap-y-3"><li><a href="/huengsberg-vorschau-intern/impressum" class="text-white underline underline-offset-3 hover:text-gruen-400">Impressum</a></li><li><a href="/huengsberg-vorschau-intern/datenschutz" class="text-white underline underline-offset-3 hover:text-gruen-400">Datenschutz</a></li><li><a href="/huengsberg-vorschau-intern/agb" class="text-white underline underline-offset-3 hover:text-gruen-400">AGB</a></li><li><a href="/huengsberg-vorschau-intern/barrierefreiheit" class="text-white underline underline-offset-3 hover:text-gruen-400">Barrierefreiheit</a></li><li><a href="/huengsberg-vorschau-intern/ki-bilder" class="text-white underline underline-offset-3 hover:text-gruen-400">KI-Bilder</a></li></ul></div></div></footer><hb-kontakt class="group/kontakt contents"><a href="#kontakt" class="fixed bottom-4 right-4 z-30 flex min-h-11 items-center gap-2.5 rounded-full bg-pink-500 px-5 py-3 text-[19px] font-bold text-white no-underline shadow-knopf transition hover:bg-pink-600 group-data-[wartet]/kontakt:max-xl:pointer-events-none group-data-[wartet]/kontakt:max-xl:opacity-0 lg:bottom-7 lg:right-8 lg:px-[26px] lg:py-3.5"><span aria-hidden="true" class="size-2.5 rounded-full bg-white"></span>Kontakt</a></hb-kontakt><script type="module">var e=class extends HTMLElement{connectedCallback(){if(!this.hasAttribute(`data-nach-kopf`))return;let e=()=>this.toggleAttribute(`data-wartet`,window.scrollY<window.innerHeight*.8);e(),window.addEventListener(`scroll`,e,{passive:!0})}};customElements.define(`hb-kontakt`,e);</script><script type="module">var e=document.querySelector(`[data-site-header]`),t=document.querySelector(`[data-menu-toggle]`),n=document.querySelector(`[data-mobile-menu]`),r=()=>e?.toggleAttribute(`data-scrolled`,window.scrollY>8);r(),window.addEventListener(`scroll`,r,{passive:!0});var i=e=>{t?.setAttribute(`aria-expanded`,String(e)),t?.setAttribute(`aria-label`,e?`Menü schließen`:`Menü öffnen`),n?.toggleAttribute(`hidden`,!e),document.documentElement.classList.toggle(`overflow-hidden`,e)};t&&n&&(t.addEventListener(`click`,()=>i(t.getAttribute(`aria-expanded`)!==`true`)),n.querySelectorAll(`a`).forEach(e=>e.addEventListener(`click`,()=>i(!1))),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&i(!1)})),document.querySelectorAll(`[data-tabs]`).forEach(e=>{let t=[...e.querySelectorAll(`[role="tab"]`)],n=e=>{t.forEach(t=>{let n=t===e;t.setAttribute(`aria-selected`,String(n)),t.tabIndex=n?0:-1,document.getElementById(t.getAttribute(`aria-controls`)??``)?.toggleAttribute(`hidden`,!n)})};t.forEach((e,r)=>{e.addEventListener(`click`,()=>n(e)),e.addEventListener(`keydown`,e=>{let i=e.key===`ArrowRight`?1:e.key===`ArrowLeft`?-1:0;if(!i)return;let a=t[(r+i+t.length)%t.length];n(a),a.focus()})})}),document.querySelectorAll(`form[data-demo-form]`).forEach(e=>{e.addEventListener(`submit`,t=>{e.getAttribute(`action`)||(t.preventDefault(),e.querySelector(`[data-form-note]`)?.removeAttribute(`hidden`))})});</script></body></html>
